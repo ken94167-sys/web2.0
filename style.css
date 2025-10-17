@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+:root {
+    --primary-color: #1f64cc;
+    --light-color: #c2c2e9;
+    --dark-color: #111;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    line-height: 1.5;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* video section */
+.video {
+    padding: 10px 0 40px;
+}
+.video-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.video-kupal {
+    margin-bottom: 20px;
+}
+
+/* utility classes */
+.navbar {
+    background: white;
+    padding: 20px;
+}
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .main-menu ul {
+    display: flex;
+}
+.navbar ul li a {
+    padding: 10px 20px;
+    display: block;
+    font-weight: 600;
+    transition: 0.5s;
+}
+.navbar ul li a:hover {
+    color: var(--primary-color);
+}
+.navbar ul li:last-child a {
+    margin-left: 10px;
+}
+
+/* Hero */
+.Hero {
+    margin-bottom: 50px;
+}
+.Hero .container {
+    background: url('Image/image-asset.png') no-repeat center bottom;
+    background-size: contain;
+    height: 550px;
+}
+.Hero .hero-content {
+    width: 70%;
+}
+.Hero .hero-text {
+    width: 70%;
+    margin-bottom: 20px;
+}
+
+/* testimonials */
+.testimonials {
+    padding: 40px 0;
+}
+.testimonials .testimonials-heading {
+    width: 700px;
+    margin-bottom: 40px;
+}
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40PX;
+
+}
+
+/* utility classes */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.container-sm {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Bottons */
+.btn {
+    display: inline-block;
+    padding: 13px 20px;
+    background: var(--light-color);
+    color: #333;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+.btn:hover {
+    opacity: 0.8;
+}
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+}
+.btn-dark {
+    background: var(--dark-color);
+    color: #fff;
+}
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* Text Classes */
+.text-xxl {
+    font-size: 3rem;
+    line-height: 1.2;
+    font-weight: 600;
+    margin: 40px 0 20px;
+}
+.text-xl {
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+}
+.text-lg {
+    font-size: 1.8rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 30px 0 20px;
+}
+.text-md {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 20px 0 10px;
+}
+.text-sm {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 10px 0 5px;
+}
+.text-center {
+    text-align: center;
+}
+
+/* background*/
+.bg-primary {
+    background: var(--primary-color);
+    color: #fff;
+}
+.bg-light {
+    background: var(--light-color);
+    color: #333;
+}
+.bg-dark {
+    background: var(--dark-color);
+    color: #fff;
+}
+.bg-black {
+    background: #000;
+    color: #fff;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    color: #000;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* hamburger button */
+.hamburger-button {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.hamburger-button .hamburger-line {
+    width: 30px;
+    height: 3px;
+    background: #333;
+    margin: 6px 0;
+}
+
+/* mobile menu */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 250px;
+    height: 100%;
+    z-index: 100;
+    background: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    transition: right 0.3s ease-in-out;
+}
+.mobile-menu.active {
+    right: 0;
+}
+.mobile-menu ul {
+    margin-top: 110px;
+    padding-right: 10px;
+}
+.mobile-menuul li {
+    margin: 10px 0;
+}
+.main-menu ul li a {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+/* Media queries */
+@media (max-width: 960px) {
+    .text-xxl{
+        font-size: 2.5rem;
+    }
+}
+@media (max-width: 670px) {
+    .navbar .main-menu {
+        display: none;
+    }
+
+    .navbar .hamburger-button {
+        display: block;
+    }
+
+    .hero .container {
+        background: url(Image/image-asset.png) no-repeat;
+        background-size: 350px 400px;
+        background-position: bottom;
+        height: 770px;
+    }
+    .hero .hero-content .hero-text {
+        width: 100%;
+        text-align: center;
+    }
+    .hero .hero-buttons .btn {
+        margin-bottom: 10px;
+        display: block;
+        width: 100%;
+    }
+}
+@media (max-width: 500px) {
+
+}
